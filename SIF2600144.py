@@ -7,9 +7,10 @@ Original file is located at
     https://colab.research.google.com/drive/1sfBCxyRX50hTzLbpqcPqI6BHFbbcaoWH
 """
 
-print("Welcome to attendance marksheet")
+print("Welcome to attendance checker")
 
 name_input = ("Please ennter your name: ")
+course_input = input("Please enter your course: ")
 total_classes = int(input("Enter the total classes held on: "))
 classes_attended = int(input("Enter the classes attended: "))
 
