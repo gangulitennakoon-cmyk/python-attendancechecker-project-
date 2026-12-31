@@ -10,7 +10,6 @@ Original file is located at
 print("Welcome to attendance checker")
 
 name_input = input("Please ennter your name: ")
-course_input = ("Please enter your course: ")
 course_input = input("Please enter your course: ")
 total_classes = int(input("Enter the total classes held on: "))
 classes_attended = int(input("Enter the classes attended: "))
